@@ -40,7 +40,7 @@ HEADERS_JSEARCH = {
 # PARÁMETROS DE BÚSQUEDA
 # =============================
 ciudades = ["Guadalajara"]
-keywords = ["QFB", "Farmaceutico", "Farmacia", "Quimico", "Responsable Sanitario", "Regulacion Sanitaria", "Farmacobiologo", "Asuntos Reguñatorios"]
+keywords = ["QFB", "Farmaceutico", "Farmacia", "Quimico", "Regulacion Sanitaria", "Farmacobiologo", "Asuntos Regulatorios"]
 
 def parse_salario_jooble(valor):
     """Extrae un número de un string de salario de Jooble (maneja $, comas y sufijo 'k')."""
