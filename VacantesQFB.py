@@ -196,7 +196,7 @@ else:
     df = df.drop_duplicates(subset=["URL"]).reset_index(drop=True)
 
     # Excluir vacantes de empresas específicas (sin importar mayúsculas/minúsculas)
-    empresas_excluidas = ["San Javier"]
+    empresas_excluidas = ["San Javier", "Axiom"]
     patron_excluidas = "|".join(empresas_excluidas)
     filas_antes = len(df)
     df = df[~df["Empresa"].str.contains(patron_excluidas, case=False, na=False)].reset_index(drop=True)
